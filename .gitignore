@@ -1,0 +1,6 @@
+node_modules/
+.env
+sitetrip.be_en.png
+screenshots/
+screenshot.js
+.tmp/
